@@ -1,0 +1,5 @@
+SELECT * FROM Employees
+LIMIT 3;
+
+SELECT * FROM Employees
+LIMIT 3 OFFSET 3;
